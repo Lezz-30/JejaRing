@@ -1,9 +1,9 @@
-# JejaRing - Kelompok 0
+# JejaRing - Kelompok GGS
 
 Situs jaringan profil profesional sederhana untuk Praktikum Teknologi Komputer, Informatika UKDW.
 Proyek latihan, bukan layanan resmi.
 
-Lihat online: https://USERNAME-KETUA.github.io/jejaring/
+Lihat online: https://github.com/Lezz-30/JejaRing.git
 
 | Peran | Nama | Username GitHub | Laman |
 |-------|------|-----------------|-------|
